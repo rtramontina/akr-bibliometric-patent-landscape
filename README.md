@@ -34,6 +34,11 @@ python3 -m unittest discover -s tests -v
 The script uses only the Python standard library. Optional plotting and
 notebook dependencies are pinned in `requirements-lock.txt`.
 
+Continuous-integration configuration is intentionally not included in the
+initial private release because the publishing credential was not authorised
+to manage GitHub Actions workflows. The documented test commands are the
+release gate and can be added to institutional CI without changing the code.
+
 ## Repository map
 
 - `queries/`: versioned scholarly and patent query templates;
@@ -68,4 +73,3 @@ classification, evidence ladder, analyses or interpretations. See
 Start with [adapting the workflow](docs/adapting_the_workflow.md). Software is
 MIT licensed. Synthetic examples are dedicated to the public domain under
 CC0; no licence is granted here for third-party database exports.
-
