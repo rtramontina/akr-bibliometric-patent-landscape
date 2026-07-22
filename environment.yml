@@ -1,0 +1,11 @@
+name: enzyme-landscape
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip=24.3
+  - r-base=4.4
+  - r-ggplot2=3.5
+  - pip:
+      - -r requirements-lock.txt
+

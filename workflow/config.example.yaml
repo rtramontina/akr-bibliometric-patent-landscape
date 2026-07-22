@@ -1,0 +1,6 @@
+scholarly: examples/synthetic/scholarly_records.csv
+patents: examples/synthetic/patent_records.csv
+random_seed: 20260722
+minimum_keyword_occurrence: 2
+counting_method: full
+

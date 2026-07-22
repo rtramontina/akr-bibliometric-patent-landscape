@@ -1,0 +1,15 @@
+{
+  "query": {
+    "bool": {
+      "should": [
+        {"match": {"title": "<CANONICAL ENZYME FAMILY NAME>"}},
+        {"match": {"abstract": "<CANONICAL ENZYME FAMILY NAME>"}},
+        {"match": {"claims": "<VERIFIED FAMILY OR GENE TERM>"}}
+      ],
+      "minimum_should_match": 1
+    }
+  },
+  "sort": [{"date_published": "asc"}],
+  "include": ["lens_id", "jurisdiction", "doc_number", "kind", "title", "abstract", "date_published", "priority_claims", "families"]
+}
+

@@ -1,0 +1,4 @@
+reference_number,citation_key,reference_type,zotero_item_key,doi,patent_family_id,representative_patent_publication,cited_sections,verification_status
+1,example_primary_2026,scholarly,XXXXXXX,10.0000/example,,,Introduction,VERIFY
+2,example_patent_2026,patent,YYYYYYY,,FAMILY-EXAMPLE,WO 2026/000000 A1,Translation,VERIFY
+

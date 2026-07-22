@@ -1,0 +1,6 @@
+publication_number,simple_family_id,priority_date,title,domain,evidence_level,family_document_count
+US SYN 0001 A1,FAM-SYN-01,2010-01-01,Synthetic target national publication,Biomedical,E2,2
+WO SYN 0002 A1,FAM-SYN-02,2015-03-12,Synthetic biocatalytic method,Biocatalysis,E4,1
+CN SYN 0003 A,FAM-SYN-03,2018-08-01,Synthetic enzyme mutant,Biocatalysis,E5,1
+WO SYN 0004 A1,FAM-SYN-04,2020-05-05,Synthetic biomass pathway,Biomass,E3,1
+EP SYN 0005 A1,FAM-SYN-05,2023-02-14,Synthetic optional component,Other,E1,1

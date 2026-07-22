@@ -1,0 +1,16 @@
+source,target,weight
+aldehyde,redox,1
+aldehyde,stress,1
+cofactor,engineering,1
+cofactor,mechanism,1
+cofactor,stereoselectivity,1
+cofactor,structure,1
+engineering,stereoselectivity,1
+enzyme family,nomenclature,1
+enzyme family,sequence,1
+fermentation,pathway,1
+fermentation,redox,1
+mechanism,structure,1
+nomenclature,sequence,1
+pathway,redox,1
+redox,stress,1

@@ -1,0 +1,13 @@
+dataset,field,type,required,description
+scholarly,source_id,string,yes,Database-specific stable record identifier
+scholarly,doi,string,no,Normalised DOI where available
+scholarly,title,string,yes,Publication title as exported
+scholarly,year,integer,yes,Publication year
+scholarly,keywords,semicolon-list,no,Author or indexed terms with provenance retained
+scholarly,domain,string,no,Versioned non-exclusive or exclusive domain label as documented
+patent,publication_number,string,yes,Publication identifier including kind code where available
+patent,simple_family_id,string,yes,Database-supplied or documented normalised simple-family identifier
+patent,priority_date,ISO-date,yes,Earliest documented priority date used for temporal analysis
+patent,evidence_level,enum,yes,E0 through E5 patent-disclosure evidence level
+patent,domain,string,no,Versioned patent-domain label
+

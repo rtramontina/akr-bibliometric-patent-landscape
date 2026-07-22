@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+results/
+data/raw/
+data/interim/
+*.docx
+*.pdf
+*.zip
+*.xlsx
+

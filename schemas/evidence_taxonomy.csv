@@ -1,0 +1,8 @@
+level,label,minimum_review_requirement,interpretation_boundary
+E0,Mention only,Title/abstract or equivalent triage,Central technical role not established
+E1,Claimed,Claim or equivalent text located,Claim is not experimental validation
+E2,Described,Technical description located,Description is not demonstrated performance
+E3,Experimentally demonstrated,Supporting passage manually reviewed,Patent-reported evidence only
+E4,Quantified,Quantified supporting passage manually reviewed,Conditions and comparators remain essential
+E5,Process or scale evidence,Process/scale passage manually reviewed,Not proof of commercial adoption
+

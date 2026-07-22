@@ -1,0 +1,8 @@
+source_id,doi,title,year,country,domain,keywords
+SYN-001,10.0000/synthetic.001,Synthetic enzyme family nomenclature,2001,Country A,Foundations,nomenclature;enzyme family;sequence
+SYN-002,10.0000/synthetic.002,Synthetic structural comparison,2004,Country B,Structure,structure;mechanism;cofactor
+SYN-003,10.0000/synthetic.003,Synthetic stress response study,2012,Country A,Physiology,stress;aldehyde;redox
+SYN-004,10.0000/synthetic.004,Synthetic biocatalyst engineering,2018,Country C,Biocatalysis,engineering;stereoselectivity;cofactor
+SYN-005,10.0000/synthetic.005,Synthetic pathway integration,2022,Country A;Country C,Metabolic engineering,pathway;redox;fermentation
+SYN-006,10.0000/synthetic.005,Synthetic duplicate for audit,2022,Country A;Country C,Metabolic engineering,pathway;redox
+

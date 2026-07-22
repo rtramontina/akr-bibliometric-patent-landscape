@@ -1,0 +1,13 @@
+# Replace every angle-bracket placeholder and record the database, platform,
+# execution date, filters, result count and export filename.
+TS=(
+  "<CANONICAL ENZYME FAMILY NAME>"
+  OR "<LEGACY NAME>"
+  OR "<VERIFIED GENE SYMBOL>"
+  OR "<VERIFIED PROTEIN IDENTIFIER>"
+)
+AND TS=(<OPTIONAL APPLICATION OR CONTEXT TERMS>)
+
+# Never use a short acronym wildcard alone. Validate candidate records against
+# authoritative nomenclature, sequence/domain, structure or primary evidence.
+

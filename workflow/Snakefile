@@ -1,0 +1,15 @@
+configfile: "config.example.yaml"
+
+rule all:
+    input:
+        "results/synthetic/manifest.json"
+
+rule synthetic_workflow:
+    input:
+        scholarly=config["scholarly"],
+        patents=config["patents"]
+    output:
+        "results/synthetic/manifest.json"
+    shell:
+        "python3 scripts/run_synthetic_workflow.py --scholarly {input.scholarly} --patents {input.patents} --out results/synthetic"
+
