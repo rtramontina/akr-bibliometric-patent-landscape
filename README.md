@@ -2,7 +2,7 @@
 
 This repository provides a reproducible and adaptable workflow for mapping
 scholarly and patent landscapes of enzyme superfamilies. It was developed for
-an aldo–keto reductase (AKR) study, but the public example contains only
+an aldo–keto reductase (AKR) study, but the redistributable example contains only
 synthetic records and generic templates.
 
 ## What the workflow does
