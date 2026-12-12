@@ -1,27 +1,22 @@
-# Enzyme-superfamily bibliometric and patent landscapes
+# Aldo–keto reductases · Research and innovation landscape
 
-This repository provides a reproducible and adaptable workflow for mapping
-scholarly and patent landscapes of enzyme superfamilies. It was developed for
-an aldo–keto reductase (AKR) study, but the redistributable example contains only
-synthetic records and generic templates.
+Companion to Chapter 1 of *The Enzymes*, **Mapping the Aldo-Keto Reductase Research and Innovation Landscape**, by Robson Tramontina.
 
-## What the workflow does
+[Chapter guide](chapter/README.md) · [Supporting information](chapter/supporting-information.md) · [Data access](docs/code_and_data_availability.md) · [Software citation](CITATION.cff)
 
-1. records exact scholarly and patent queries;
-2. validates required fields without silently dropping records;
-3. deduplicates scholarly records by DOI, stable identifier, then title/year;
-4. normalises patent publications into user-supplied family identifiers;
-5. builds term co-occurrence and collaboration edge lists;
-6. summarises temporal and thematic activity;
-7. classifies patent relevance and disclosed evidence on an E0–E5 ladder;
-8. exports machine-readable tables, validation reports and figure inputs;
-9. audits cited Zotero items and stable patent representatives.
+The chapter follows two lines of evidence. Publications describe which questions researchers study. Patent families group related filings so that an invention filed in several jurisdictions can be counted once. The two analyses use different denominators.
 
-The workflow describes indexed documents and patent disclosures. It does not
-prove enzyme identity, catalytic activity, causal knowledge transfer, legal
-validity, freedom to operate, commercial adoption or industrial performance.
+| I want to… | Start here |
+| --- | --- |
+| Trace a figure or table to its source | [Guide to the chapter and its supplement](chapter/README.md) |
+| Check the search methods | [Search record and limitations](queries/README.md) |
+| Extract Tables S1–S5 and Figures S1–S2 from my copy | [Local extraction and checks](chapter/supporting-information.md) |
+| Run a small example without database access | [Quick start](#quick-start) |
+| Adapt the workflow to another enzyme family | [Methods guide](docs/adapting_the_workflow.md) and [input schema](schemas/data_dictionary.csv) |
 
-## Quick start with synthetic data
+## Quick start
+
+Use Python 3.11 or later from the repository root. The example uses only the standard library, runs offline and requires no credentials.
 
 ```bash
 python3 scripts/run_synthetic_workflow.py \
@@ -31,45 +26,24 @@ python3 scripts/run_synthetic_workflow.py \
 python3 -m unittest discover -s tests -v
 ```
 
-The script uses only the Python standard library. Optional plotting and
-notebook dependencies are pinned in `requirements-lock.txt`.
+The [fictional inputs](examples/synthetic/) contain six articles and six patent publications. One duplicate article is removed and two filings share a family. The result is **five unique articles and five patent families**. The tests compare all seven outputs with the [expected files](examples/expected/).
 
-Continuous-integration configuration is intentionally not included in the
-initial private release because the publishing credential was not authorised
-to manage GitHub Actions workflows. The documented test commands are the
-release gate and can be added to institutional CI without changing the code.
+## What the example computes
 
-## Repository map
+| Output | Unit or rule |
+| --- | --- |
+| [Annual counts](examples/expected/scholarly_annual.csv) and [article domains](examples/expected/scholarly_domain.csv) | One retained article per row of the input after deduplication |
+| [Exclusions](examples/expected/scholarly_exclusions.csv) | Source ID, zero-based index of the retained row and matching rule |
+| [Keyword edges](examples/expected/keyword_edges.csv) | Each distinct keyword pair contributes at most once per article |
+| [Family representatives](examples/expected/patent_families.csv) and [patent domains](examples/expected/patent_domain.csv) | One representative per supplied simple family ID |
+| [Manifest](examples/expected/manifest.json) | Counts before and after grouping |
 
-- `queries/`: versioned scholarly and patent query templates;
-- `schemas/`: input contracts and data dictionaries;
-- `src/enzyme_landscape/`: validation, deduplication, networks, temporal
-  summaries, family normalisation and evidence taxonomy;
-- `workflow/Snakefile`: example raw-to-derived orchestration;
-- `figures/`: reusable R figure template;
-- `examples/synthetic/`: fictitious, redistributable test records;
-- `examples/expected/`: deterministic expected outputs;
-- `docs/`: adaptation, licensing, responsible-use and reproducibility notes;
-- `zotero/`: cited-only export and audit templates.
-
-## Data boundary
-
-This repository does **not** contain raw Web of Science, Scopus or Lens
-exports, full patent text, publisher PDFs, copyrighted articles, API tokens,
-private correspondence or an unpublished manuscript. Authorised users must
-retrieve source records under their own institutional or subscription terms.
-See [data governance](docs/data_governance.md) and
-[data availability](docs/code_and_data_availability.md).
-
-## Attribution
-
-Where Lens-derived metadata are used, cite The Lens and follow its current
-terms and attribution guidance. The Lens did not create or endorse the AKR
-classification, evidence ladder, analyses or interpretations. See
-[Lens attribution](docs/lens_attribution.md).
+The example reads one preassigned domain per record. The chapter allows a publication to match several research themes. Relevance screening, evidence grading, database retrieval and Zotero reconciliation require separate review. The example alone cannot recreate the chapter figures.
 
 ## Reuse
 
-Start with [adapting the workflow](docs/adapting_the_workflow.md). Software is
-MIT licensed. Synthetic examples are dedicated to the public domain under
-CC0; no licence is granted here for third-party database exports.
+- [Running and testing](docs/running.md) covers the Python commands, optional Snakemake workflow and R plotting template.
+- [Analysis code](src/enzyme_landscape/) implements the counting rules. The [evidence scale](schemas/evidence_taxonomy.csv) defines the supplied patent grades.
+- [Reproducibility checklist](docs/reproducibility_checklist.md), [responsible use](docs/responsible_use.md) and [Zotero workflow](docs/zotero_workflow.md) cover decisions outside the example.
+
+The [MIT license](LICENSE) covers the software. The synthetic inputs are available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Licensed exports, manuscript files and private Zotero records stay outside Git. See [data governance](docs/data_governance.md) and [The Lens attribution](docs/lens_attribution.md).

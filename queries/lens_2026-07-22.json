@@ -1,0 +1,22 @@
+{
+  "name": "akr-direct-mention-v01",
+  "source": "The Lens Patent API",
+  "checked_on": "2026-07-22",
+  "endpoint": "https://api.lens.org/patent/search",
+  "api_version": "2.19.3",
+  "patent_schema_version": "1.6.5",
+  "settings": {
+    "query": "aldo keto reductase",
+    "stemming": true,
+    "language": "EN",
+    "group_by": null,
+    "filters": [],
+    "sort": [
+      {
+        "date_published": "asc"
+      }
+    ]
+  },
+  "unit": "patent publication",
+  "subsequent_grouping": "source-defined simple family"
+}

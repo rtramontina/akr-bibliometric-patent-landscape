@@ -1,17 +1,47 @@
+# Local configuration and credentials
 .DS_Store
 .env
 .env.*
 *.key
 *.pem
+*.token
+*.sqlite
+*.sqlite-*
+
+# Python and workflow state
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
-results/
-data/raw/
-data/interim/
+*.egg-info/
+.snakemake/
+build/
+dist/
+
+# Local analysis, database exports and bibliographic files
+/results/
+/data/
+/private/
+*.ris
+*.bib
+*.enw
+*.parquet
+*.jsonl
+*.tsv
+*.csv
+!examples/synthetic/*.csv
+!examples/expected/*.csv
+!schemas/*.csv
+!queries/*_template.csv
+!zotero/*_template.csv
+
+# Manuscript and supplement files
+*.doc
 *.docx
 *.pdf
 *.zip
 *.xlsx
-
+Table_S*.csv
+Figure_S*.png
+*.tif
+*.tiff

@@ -1,0 +1,2 @@
+# Optional workflow runner tested with Python 3.12.
+snakemake==9.27.2

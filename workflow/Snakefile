@@ -1,15 +1,40 @@
-configfile: "config.example.yaml"
+import sys
+from pathlib import Path
+
+configfile: "workflow/config.example.yaml"
+
+OUTDIR = "results/synthetic"
+OUTPUTS = [
+    f"{OUTDIR}/{name}"
+    for name in (
+        "scholarly_annual.csv",
+        "scholarly_domain.csv",
+        "keyword_edges.csv",
+        "patent_families.csv",
+        "patent_domain.csv",
+        "scholarly_exclusions.csv",
+        "manifest.json",
+    )
+]
+
 
 rule all:
     input:
-        "results/synthetic/manifest.json"
+        OUTPUTS
+
 
 rule synthetic_workflow:
     input:
         scholarly=config["scholarly"],
-        patents=config["patents"]
+        patents=config["patents"],
+        driver="scripts/run_synthetic_workflow.py",
+        modules=sorted(str(p) for p in Path("src/enzyme_landscape").glob("*.py"))
     output:
-        "results/synthetic/manifest.json"
+        OUTPUTS
+    params:
+        python=sys.executable,
+        outdir=OUTDIR
     shell:
-        "python3 scripts/run_synthetic_workflow.py --scholarly {input.scholarly} --patents {input.patents} --out results/synthetic"
+        "{params.python:q} {input.driver:q} --scholarly {input.scholarly:q} "
+        "--patents {input.patents:q} --out {params.outdir:q}"
 

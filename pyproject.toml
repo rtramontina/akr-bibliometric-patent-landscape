@@ -4,8 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enzyme-landscape"
-version = "0.1.0"
+version = "0.2.0"
 description = "Reproducible scholarly and patent landscape utilities for enzyme superfamilies"
+readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [{name = "Robson Tramontina"}]
@@ -20,6 +21,10 @@ analysis = [
   "scipy==1.14.1",
 ]
 test = ["pytest==8.3.4"]
+
+[project.urls]
+Repository = "https://github.com/rtramontina/akr-bibliometric-patent-landscape"
+Documentation = "https://github.com/rtramontina/akr-bibliometric-patent-landscape/tree/main/chapter"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,0 +1,5 @@
+# Keep byte-for-byte comparisons stable even when core.autocrlf is enabled.
+examples/expected/* -text
+*.py text eol=lf
+*.md text eol=lf
+workflow/Snakefile text eol=lf
