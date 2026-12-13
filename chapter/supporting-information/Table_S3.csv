@@ -1,0 +1,16 @@
+Lens family ID,Earlier sample role,Manual sample review,Frozen taxonomy role,Disposition
+LENS-AKR-V03-1137,AKR_CORE,AKR_BIOMEDICAL_TARGET,AKR_CORE,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0147,AKR_PATHWAY_COMPONENT,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0116,AKR_PATHWAY_COMPONENT,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0096,AKR_PATHWAY_COMPONENT,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0332,AKR_PATHWAY_COMPONENT,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0149,AKR_PATHWAY_COMPONENT,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0441,AKR_PATHWAY_COMPONENT,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-1220,AKR_PATHWAY_COMPONENT,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0901,AKR_PATHWAY_COMPONENT,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-1571,AKR_OPTIONAL_COMPONENT,AKR_CORE,AKR_OPTIONAL_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0890,AKR_BIOMEDICAL_TARGET,AKR_OPTIONAL_COMPONENT,AKR_BIOMEDICAL_TARGET,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0476,AKR_BIOMEDICAL_TARGET,AKR_OPTIONAL_COMPONENT,AKR_BIOMEDICAL_TARGET,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0580,AKR_BACKGROUND_ONLY,AKR_OPTIONAL_COMPONENT,AKR_BACKGROUND_ONLY,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0013,AKR_BACKGROUND_ONLY,AKR_CORE,AKR_PATHWAY_COMPONENT,Preserved; requires scientific adjudication before recoding frozen taxonomy
+LENS-AKR-V03-0448,AKR_BACKGROUND_ONLY,AKR_PATHWAY_COMPONENT,AKR_BACKGROUND_ONLY,Preserved; requires scientific adjudication before recoding frozen taxonomy

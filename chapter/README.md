@@ -1,6 +1,6 @@
-# Reader’s guide to Chapter 1
+# Reader’s guide to the landscape chapter
 
-[Repository home](../README.md) · [Search record](../queries/README.md) · [Extract the supplement](supporting-information.md)
+[Repository home](../README.md) · [Search record](../queries/README.md) · [Supporting information (PDF)](supporting-information/Supporting_information.pdf) · [Download tables](supporting-information.md)
 
 *Mapping the Aldo-Keto Reductase Research and Innovation Landscape* connects the reactions of individual AKRs with research trends and patent disclosures. Use the following map to identify which evidence supports each part of the argument.
 
@@ -11,24 +11,24 @@
 | Figure 1 | Selection of a carbonyl group and a cofactor | The biochemical studies cited in the legend and Table 1 |
 | Figure 2 | Change in annual publication counts | The archived Web of Science series. Table S1 gives the counting unit and S5 separates the partial year |
 | Figure 3 | Changes in the share of publications on each topic | Table S5. A paper can match several themes, so percentages across themes need not add to 100% |
-| Figure 4 | Distribution of research themes and proposed applications | Table S5 for publication themes and Table S2 for patent domains. Read each panel with its own denominator |
+| Figure 4 | Keyword co-occurrence and median publication year | The network links terms used in the same publications. The median year describes when a term appeared in the archive |
+| Figure 5 | How substrate position, reaction chemistry and cellular context affect AKR function | The primary studies in the legend, Table 1 and the discussion of NphT in Section 8 |
+| Figure 6 | Patent screening, application domains and earliest priority years | Tables S1, S2 and S4. The priority-year subsets overlap, whereas each family has one primary domain |
 | Table 1 | Substrate, cofactor and measured product | The cited enzyme studies and their assay conditions |
 | Table 2 | What each patent reports about the intended use | The [patent publications](#patent-publications) and the specific examples cited in the chapter |
 | Table 3 | Questions that remain open | The starting evidence and proposed measurements occupy separate columns |
 
 ## Supporting information
 
-The [companion document](supporting-information.md) contains the following items. The local extraction tool retains their original numbering.
+The [supporting information](supporting-information/Supporting_information.pdf) explains the five tables below. Each table links to a CSV file.
 
 | Item | Question it answers | How to interpret it |
 | --- | --- | --- |
-| Table S1 | Which datasets and counting units were used? | Distinguish publications, theme assignments, patent filings and simple families |
-| Table S2 | Which patent domains received detailed review? | Grades E2–E5 apply only to the selected families. Selection was purposive |
-| Table S3 | Which patent classifications changed on review? | The disagreements concern the role of an AKR within an invention |
-| Table S4 | Can two families share a representative publication? | The sensitivity check uses the publication as an alternative counting unit |
-| Table S5 | How do the three complete periods relate to the full snapshot? | For each theme, add the partial year once after summing the three periods |
-| Figure S1 | Which keywords occur together? | Edges represent co-occurrence. Network position alone cannot establish a biochemical relationship |
-| Figure S2 | How does the evidence reviewed vary by domain? | Compare coverage first. The grade distribution describes only the reviewed subset |
+| [Table S1](supporting-information/Table_S1.csv) | Which datasets and counting units were used? | Distinguish publications, theme assignments, patent filings and simple families |
+| [Table S2](supporting-information/Table_S2.csv) | Which patent domains received detailed review? | The grade counts describe only the 30 families selected for review |
+| [Table S3](supporting-information/Table_S3.csv) | Where did classifications differ? | The disagreements concern the role of an AKR within an invention |
+| [Table S4](supporting-information/Table_S4.csv) | Can two families share a representative publication? | The sensitivity check uses the publication as an alternative counting unit |
+| [Table S5](supporting-information/Table_S5.csv) | How do the three complete periods relate to the full snapshot? | For each theme, add the partial year once after summing the three periods |
 
 ## Patent publications
 

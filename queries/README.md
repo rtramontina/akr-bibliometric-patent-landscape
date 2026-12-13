@@ -6,7 +6,7 @@ The two analyses use the July 2026 snapshots described in Supporting Table S1. T
 
 | Source | Search history | Unit used in the chapter |
 | --- | --- | --- |
-| Web of Science Core Collection | The archived records span 1974 through July 2026. The original query, exact execution date and complete filter settings could not be recovered | One indexed publication. Themes based on titles and abstracts can overlap |
+| Web of Science Core Collection | The archived records span 1974 through July 2026. The original query, exact execution date and complete filter settings could not be recovered | One indexed publication. Themes can overlap across title, abstract, author keywords, Keywords Plus, Web of Science categories and research areas |
 | [The Lens](https://www.lens.org/) | The unquoted search `aldo keto reductase` was checked on 2026-07-22 against the earlier publication export. The sets of publication identifiers matched | One source-defined simple family for the application landscape. Each selected family has one primary domain |
 
 ## Interpreting the snapshot

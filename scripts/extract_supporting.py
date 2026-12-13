@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract the five tables and two images in the Chapter 1 supplement locally."""
+"""Extract the landscape chapter’s five supporting tables from a local DOCX."""
 
 import argparse
 import csv
@@ -37,7 +37,7 @@ def table(node):
 
 def validate(tables):
     if len(tables) != len(COLUMNS):
-        raise ValueError("Expected five Chapter 1 supporting tables.")
+        raise ValueError("Expected five supporting tables for the landscape chapter.")
     for i, (rows, labels) in enumerate(zip(tables, COLUMNS), 1):
         if len(rows) < 2 or any(len(row) != len(labels) for row in rows):
             raise ValueError(f"Table S{i} has missing rows or inconsistent columns.")
@@ -75,13 +75,20 @@ def parse(data):
             raise ValueError("No Word document body.")
         tables = [table(t) for t in body.findall(W + "tbl")]
         validate(tables)
-        rels = {r.get("Id"): r.get("Target") for r in ET.fromstring(read("word/_rels/document.xml.rels"))
-                if r.get("Type", "").endswith("/image") and r.get("TargetMode") != "External"}
+        # The current supplement has tables only. Older copies include a pair
+        # of PNGs. A partially populated legacy document must still fail.
+        rels = {}
+        rel_path = "word/_rels/document.xml.rels"
+        if rel_path in z.namelist():
+            rels = {r.get("Id"): r.get("Target") for r in ET.fromstring(read(rel_path))
+                    if r.get("Type", "").endswith("/image") and r.get("TargetMode") != "External"}
         images = {}
         pending = None
         for p in body.findall(W + "p"):
-            heading = re.match(r"Supporting Figure (S[12])\.", paragraph(p))
+            heading = re.match(r"Supporting Figure (S\d+)\.", paragraph(p))
             if heading:
+                if pending or heading[1] in images or heading[1] not in {"S1", "S2"}:
+                    raise ValueError("Unexpected or incomplete supporting figure sequence.")
                 pending = heading[1]
             for pic in p.iter(A + "blip"):
                 target = rels.get(pic.get(R + "embed")) or ""
@@ -92,7 +99,7 @@ def parse(data):
                     raise ValueError("The embedded image is not a PNG.")
                 images[pending] = image
                 pending = None
-        if set(images) != {"S1", "S2"}:
+        if pending or (images and set(images) != {"S1", "S2"}):
             raise ValueError("Missing supporting figure.")
     return tables, images
 
@@ -110,13 +117,16 @@ def extract(source, out):
     manifest = {
         "source_sha256": hashlib.sha256(data).hexdigest(),
         "python": sys.version.split()[0],
-        "checks": ["S1–S5 headers", "S2 row and column totals", "S5 period totals", "S1–S2 image relationships"],
+        "checks": ["S1–S5 headers", "S2 row and column totals", "S5 period totals"],
         "sha256": {key: hashlib.sha256(content).hexdigest() for key, content in files.items()},
     }
+    if images:
+        manifest["checks"].append("S1–S2 image relationships")
     out.mkdir(parents=True, exist_ok=False)
     for name, payload in files.items():
         (out / name).write_bytes(payload)
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    return len(images)
 
 
 def main():
@@ -125,10 +135,11 @@ def main():
     parser.add_argument("--out", type=Path, default=Path("results/supporting"))
     args = parser.parse_args()
     try:
-        extract(args.supplement, args.out)
+        image_count = extract(args.supplement, args.out)
     except (OSError, ValueError, IndexError, BadZipFile, KeyError, ET.ParseError) as exc:
         parser.error(str(exc))
-    print(f"Extracted five tables, two figures and a checksum manifest to {args.out}. Keep these files local.")
+    figures = ", two figures" if image_count else ""
+    print(f"Extracted five tables{figures} and a checksum manifest to {args.out}. Keep these files local.")
 
 
 if __name__ == "__main__":

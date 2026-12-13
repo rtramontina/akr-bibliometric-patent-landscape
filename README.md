@@ -1,8 +1,8 @@
 # Aldo–keto reductases · Research and innovation landscape
 
-Companion to Chapter 1 of *The Enzymes*, **Mapping the Aldo-Keto Reductase Research and Innovation Landscape**, by Robson Tramontina.
+Companion to Robson Tramontina’s landscape chapter in *The Enzymes*, **Mapping the Aldo-Keto Reductase Research and Innovation Landscape**.
 
-[Chapter guide](chapter/README.md) · [Supporting information](chapter/supporting-information.md) · [Data access](docs/code_and_data_availability.md) · [Software citation](CITATION.cff)
+[Chapter guide](chapter/README.md) · [Supporting information (PDF)](chapter/supporting-information/Supporting_information.pdf) · [Tables S1–S5 (CSV)](chapter/supporting-information.md) · [Data access](docs/code_and_data_availability.md) · [Software citation](CITATION.cff)
 
 The chapter follows two lines of evidence. Publications describe which questions researchers study. Patent families group related filings so that an invention filed in several jurisdictions can be counted once. The two analyses use different denominators.
 
@@ -10,7 +10,8 @@ The chapter follows two lines of evidence. Publications describe which questions
 | --- | --- |
 | Trace a figure or table to its source | [Guide to the chapter and its supplement](chapter/README.md) |
 | Check the search methods | [Search record and limitations](queries/README.md) |
-| Extract Tables S1–S5 and Figures S1–S2 from my copy | [Local extraction and checks](chapter/supporting-information.md) |
+| Download the tables | [S1](chapter/supporting-information/Table_S1.csv) · [S2](chapter/supporting-information/Table_S2.csv) · [S3](chapter/supporting-information/Table_S3.csv) · [S4](chapter/supporting-information/Table_S4.csv) · [S5](chapter/supporting-information/Table_S5.csv) |
+| Check a local Word copy of the supplement | [Extraction and checks](chapter/supporting-information.md#optional-local-extraction) |
 | Run a small example without database access | [Quick start](#quick-start) |
 | Adapt the workflow to another enzyme family | [Methods guide](docs/adapting_the_workflow.md) and [input schema](schemas/data_dictionary.csv) |
 
@@ -46,4 +47,4 @@ The example reads one preassigned domain per record. The chapter allows a public
 - [Analysis code](src/enzyme_landscape/) implements the counting rules. The [evidence scale](schemas/evidence_taxonomy.csv) defines the supplied patent grades.
 - [Reproducibility checklist](docs/reproducibility_checklist.md), [responsible use](docs/responsible_use.md) and [Zotero workflow](docs/zotero_workflow.md) cover decisions outside the example.
 
-The [MIT license](LICENSE) covers the software. The synthetic inputs are available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Licensed exports, manuscript files and private Zotero records stay outside Git. See [data governance](docs/data_governance.md) and [The Lens attribution](docs/lens_attribution.md).
+The [MIT license](LICENSE) covers the software. The synthetic inputs are available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). These licenses do not extend to the chapter’s supporting information or third-party database records. Licensed exports, the manuscript and private Zotero records stay outside Git. See [data governance](docs/data_governance.md) and [The Lens attribution](docs/lens_attribution.md).

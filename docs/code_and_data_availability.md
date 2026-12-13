@@ -7,7 +7,7 @@
 | Analysis utilities, schemas, workflow and tests | [Source](../src/enzyme_landscape/), [schemas](../schemas/), [workflow](../workflow/) and [tests](../tests/) |
 | Search provenance | [Documented search settings and outstanding gaps](../queries/README.md) |
 | Reproducible example | [Fictional inputs](../examples/synthetic/) and [expected outputs](../examples/expected/) |
-| Supporting Tables S1–S5 and Figures S1–S2 | The separate Chapter 1 Supporting Information. Use the [local extraction guide](../chapter/supporting-information.md) with an authorized copy |
+| Supporting information for the landscape chapter | [Supporting information (PDF)](../chapter/supporting-information/Supporting_information.pdf) and [Tables S1–S5 (CSV)](../chapter/supporting-information.md) |
 | Original scholarly and patent records | Obtain access through Web of Science and [The Lens](https://www.lens.org/), subject to the terms that apply to your account |
 
 The example demonstrates the mechanics of counting and grouping. Reconstructing the chapter analyses also requires the archived inputs, manual classifications and analysis settings. The original Web of Science search settings are incomplete. A new download should be documented as a new snapshot.

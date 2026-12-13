@@ -45,3 +45,7 @@ Table_S*.csv
 Figure_S*.png
 *.tif
 *.tiff
+
+# Public supporting information for the landscape chapter
+!chapter/supporting-information/Supporting_information.pdf
+!chapter/supporting-information/Table_S[1-5].csv

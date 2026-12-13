@@ -1,0 +1,8 @@
+Dataset and counting unit,Count and scope,Interpretation boundary
+DS1: Frozen scholarly snapshot (WoS record),"2782; 2,669 through 2025; 113 in partial 2026",Exact original WoS retrieval settings remain unresolved
+DS2: Scholarly discovery-domain assignments (Record–domain assignment),"9220; 19 nonexclusive metadata domains across 2,782 records",Co-assignment is not validated function or catalytic activity
+DS3: Frozen patent publications (Unique Lens publication ID),4408; Source-defined publications; simple-family grouping retained,Patent disclosure is distinct from independent validation
+DS4: Patent simple-family taxonomy (Lens simple-family group),1726; 164 provisionally relevant; 18 AKR_CORE,Title/abstract triage; relevance and centrality are provisional
+DS5: Targeted patent landmark review (Selected simple-family group),30; 6 E2; 9 E3; 8 E4; 7 E5,Nonrandom selection; 20 abstract/title-abstract-only records
+DS6: Historical title/abstract adjudication sample (Sampled family),67; 15 centrality disagreements with current frozen taxonomy,Not a manual census; disagreements retained without recoding
+DS7: Structure/mechanism discovery screen (Scholarly record),903 topic-assigned publication records (869 in 1974–2025 + 34 in partial 2026),Metadata topic theme; not a count of experimentally determined 3D structures

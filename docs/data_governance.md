@@ -2,26 +2,27 @@
 
 ## Included
 
-- original source code and tests;
-- query and schema templates;
-- fictitious synthetic records;
-- data dictionaries and validation logic;
-- reproducibility and attribution instructions.
+- Original source code and tests
+- Query and schema templates
+- Synthetic examples
+- Data dictionaries and validation logic
+- Reproducibility and attribution instructions
+- The [supporting information PDF and Tables S1–S5](../chapter/supporting-information.md) for the landscape chapter
 
 ## Excluded
 
-- raw or record-level Web of Science and Scopus exports;
-- raw Lens exports or full patent text where redistribution is not authorised;
-- publisher PDFs and copyrighted article full text;
-- unpublished manuscripts, editor correspondence and private Zotero data;
-- credentials, tokens, Keychain material and local filesystem paths.
+- Raw or record-level Web of Science and Scopus exports
+- Raw Lens exports and full patent texts
+- Publisher PDFs and copyrighted article full text
+- Manuscript files, editor correspondence, direct contact details and private Zotero data
+- Credentials, tokens, Keychain material and local filesystem paths
 
-Aggregated outputs from a real study should be published only after checking
-the governing database terms, institutional licences, disclosure risk and
-publisher policy. Until that review is complete, keep the working repository
-private. Checksums can document authorised local inputs without redistributing
-them.
+Keep working data and local extractions private. Before adding any further
+study outputs, check the governing database terms, institutional licences,
+disclosure risk and publisher policy. Checksums can document authorised
+local inputs without redistributing them.
 
 Synthetic data in `examples/synthetic/` are released under CC0 1.0. The MIT
-software licence does not grant rights to third-party database records.
+software licence covers the code. Neither licence extends to the supporting
+information or third-party database records.
 
